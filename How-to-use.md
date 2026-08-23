@@ -122,7 +122,7 @@ Text kann nicht radiert werden.
 
 
 ***
-### 16
+### 16 Reset
 Reset entfernt Werkzeuge von der Arbeitsfläche. Formen, Text und Notizen werden nicht entfernt.
 
 ***
