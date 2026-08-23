@@ -61,18 +61,20 @@ Das Navigationsdreieck liegt fest auf der Karte auf.
 ### 7 Anlegedreieck
 Blendet das Anlegedreieck ein. 
 
-<img width="544" height="278" alt="grafik" src="https://github.com/user-attachments/assets/f70d6750-5806-4c89-867a-6c1652d85e31" />
+<img width="435" height="222" alt="grafik" src="https://github.com/user-attachments/assets/f70d6750-5806-4c89-867a-6c1652d85e31" />
 
 Das Anlegedreieck verfügt über drei verschiedene Modi:
 
 #### Modus: Aktiv
-Dieser Modus ist direkt nach dem Einblenden aktiv. Das Anlegedreieck heftet sich an den Mauszeiger und versucht automatisch, sich mit seiner Hypotenuse an die Seite des Navigationsdreiecks anzudocken, der es per Mausbewegung angenähert wird.
+Dieser Modus ist direkt nach dem Einblenden aktiv. Das Anlegedreieck heftet sich an den Mauszeiger und versucht automatisch, sich mit seiner Hypotenuse an die Seite des Navigationsdreiecks anzudocken, der es per Mausbewegung angenähert wird. Zum Beispiel, beim Ziehen des Anlegedreiecks über die Kathete des Navigationsdreiecks passt das Anlegedreieck seine Ausrichtung automatisch an:
 
-<img width="289" height="124" alt="grafik" src="https://github.com/user-attachments/assets/82afe396-e41e-465a-b4a4-1bd40fe37188" />
+<img width="214" height="160" alt="grafik" src="https://github.com/user-attachments/assets/6e372965-d040-4763-8e57-3b95a17fe81c" />  ==>
+<img width="215" height="130" alt="grafik" src="https://github.com/user-attachments/assets/7af7cea3-001d-4c13-9c1a-b5b873adb475" />
 
-Beim Ziehen des Anlegedreiecks über die Kathete des Navigationsdreiecks passt das Anlegedreieck seine Ausrichtung automatisch an:
 
-<img width="260" height="161" alt="grafik" src="https://github.com/user-attachments/assets/356b6d06-8d76-49ef-9511-fe5078e8261f" />
+
+
+
 
 Das Werkzeug besitzt eine kleine Einrast-Toleranz, sollte jedoch möglichst präzise an der Linie platziert werden. Ein **Links-Klick** platziert das Dreieck und wechselt in den Modus *Angelegt*.
 
@@ -81,7 +83,7 @@ In diesem Modus sind beide Dreiecke miteinander gekoppelt und können nur noch e
 * **Verschieben:** **Links-Klick halten** + Mausbewegung auf dem jeweiligen Dreieck.
 * **Lösen:** Ein **Doppelklick** auf eines der beiden Dreiecke versetzt es zurück in den *Aktiven Modus* (es hängt wieder frei am Mauszeiger).
 
-<img width="873" height="560" alt="grafik" src="https://github.com/user-attachments/assets/a7cd3278-d0d2-4f3b-be39-19fc62bca24e" />
+<img width="436" height="280" alt="grafik" src="https://github.com/user-attachments/assets/a7cd3278-d0d2-4f3b-be39-19fc62bca24e" />
 
 #### Modus: Inaktiv
 Befindet sich das Anlegedreieck nicht im aktiven oder angelegten Zustand (sprich: frei abgelegt auf der Karte), verhält es sich analog zum inaktiven Navigationsdreieck. Es kann mittels **Links-Klick halten** + Mausbewegung frei verschoben werden.
