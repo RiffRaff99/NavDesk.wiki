@@ -1,4 +1,5 @@
-<img width="1690" height="144" alt="grafik" src="https://github.com/user-attachments/assets/0af264d3-2ad6-4aee-a07f-2ae8216a161c" />
+
+<img width="1690" height="144" alt="grafik" src="https://github.com/user-attachments/assets/179f2aac-7eb2-40ec-b55d-b299afcb0b84" />
 
 ***
 
@@ -100,12 +101,28 @@ Zeichnet entpsrechende Form um Eintragungen in der Karte vorzunehmen. Jede Form 
 Der Zeichnungsmodus muss aktiv verlassen werden, z.B. mit Klick auf einen anderen Modus wie "Pan/Zoom".
 
 <img width="347" height="80" alt="grafik" src="https://github.com/user-attachments/assets/3a7f5134-2f24-4918-b234-40fd245cd165" />
+
 ***
-### 13
+### 13 Text
+Beschriftung hinzufügen. Links-Klick öffnet ein Eingabefenster.
+<img width="469" height="192" alt="grafik" src="https://github.com/user-attachments/assets/8510a2bd-3081-4b43-a3e2-d6f7cc9e150c" />
+
+
 ***
-### 14
+### 14 Radierer 
+Im Radiermodus können Formen entfernt werden. Der Radierer ist ziemlich "spitz" und erfordert genaues treffen der Form. Ggf. Zoomstufe erhöhen.
+Text kann nicht radiert werden.
+
 ***
-### 15
+### 15 Notizen
+
+Öffnen und Schließen des Notizblocks. Erlaubt freie Texteingabe.
+
+<img width="514" height="381" alt="grafik" src="https://github.com/user-attachments/assets/6bb5931d-4fa0-46cf-9a44-87d36a217292" />
+
+
 ***
 ### 16
+Reset entfernt Werkzeuge von der Arbeitsfläche. Formen, Text und Notizen werden nicht entfernt.
+
 ***
