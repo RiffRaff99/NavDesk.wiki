@@ -1,6 +1,5 @@
-https://freenauticalchart.net charts can be uses to try the excercises. The results will differ though.
-E.g. 1, the Buoy ST moved between the official chart and now. Distance is not measured as 6.1 sm but 6.3. 
-Note: https://freenauticalchart.net/download/de/usage/#drucken
+https://freenauticalchart.net können verwendet werden um die Übungen zu testen, die offiziellen Ergebnisse lassen sich aber nicht reproduzieren!
+Z.B. wurde die Tonne ST in Aufgabe 1 versetzt. Hinweis: https://freenauticalchart.net/download/de/usage/#drucken
 
 | Ausschnitt | Region / Seegebiet (Orientierung) | Karte | 
 | :--- | :--- | :--- |
