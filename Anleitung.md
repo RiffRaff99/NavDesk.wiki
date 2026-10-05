@@ -113,6 +113,8 @@ Im **Aktiven Modus** kann der Zirkel rotiert werden. Analog zum Navigationsdreie
 
 *Hinweis: Der Zirkel rotiert unabhängig vom gewählten Anfasserpunkt immer um den zentralen Scheitelpunkt der beiden Schenkel.*
 
+Wenn der Zirkel an die Kanten der Karte bewegt wird, rotiert er automatisch rechtwinlick zur jeweiligen Kante. Dies vermeidet langes ausrichten, wenn z.B. zum messen einer Entfernung oder zur Abnahme des Abstands zu einem Median.
+
 * **Entfernen:** Der Zirkel kann über den **Reset** (Punkt 16) gelöscht werden. Alternativ löscht ein erneutes Aktivieren der Zirkel-Funktion in der Toolbar den aktuell dargestellten Zirkel.
 
 ---
